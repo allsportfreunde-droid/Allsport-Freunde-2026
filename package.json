@@ -38,7 +38,7 @@
     "jsonwebtoken": "^9.0.3",
     "leaflet": "^1.9.4",
     "lucide-react": "^0.577.0",
-    "next": "^16.1.7",
+    "next": "^16.4.6",
     "postcss": "^8.5.8",
     "qrcode": "^1.5.4",
     "react": "^19.2.4",
@@ -53,7 +53,7 @@
   },
   "devDependencies": {
     "@electric-sql/pglite": "^0.5.16",
-    "@react-email/ui": "^6.11.3",
+    "@react-email/ui": "^6.11.17",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/qrcode": "^1.5.6",
     "@types/ws": "^8.18.1",
