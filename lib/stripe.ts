@@ -7,9 +7,9 @@ import Stripe from "stripe";
  * Der Schlüssel darf ausschließlich serverseitig gelesen werden. Er heißt
  * bewusst nicht NEXT_PUBLIC_*, damit Next ihn niemals ins Bundle schreibt.
  */
-export function getStripe(): Stripe | null {
+export function getStripe(config?: Stripe.StripeConfig): Stripe | null {
   const key = process.env.STRIPE_SECRET_KEY;
-  return key ? new Stripe(key) : null;
+  return key ? new Stripe(key, config) : null;
 }
 
 /**
